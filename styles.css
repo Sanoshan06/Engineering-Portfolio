@@ -7,3 +7,9 @@
 .video-toolbar .video-time{white-space:nowrap;color:#c2d0df;font-size:12px;font-variant-numeric:tabular-nums}
 .video-toolbar .video-seek{flex:1;min-width:40px;accent-color:var(--accent);cursor:pointer}
 @media(max-width:520px){.video-toolbar{gap:7px;padding:9px}.video-toolbar button{padding:7px}.video-toolbar .video-toggle span,.video-toolbar .video-expand span{display:none}}
+
+/* Three source photographs; no fabricated visuals. */
+.pcb-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;aspect-ratio:16/9;background:#15202e;overflow:hidden}
+.pcb-gallery a{min-width:0;display:block;overflow:hidden}.pcb-gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .15s}.pcb-gallery a:hover img{transform:scale(1.05)}.pcb-gallery a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+/* Keep navigation readable on narrow mobile screens. */
+@media(max-width:530px){.nav .wrap{flex-direction:column;justify-content:center;gap:4px;padding-top:10px;padding-bottom:10px}.navlinks{gap:14px;flex-wrap:wrap;justify-content:center}.hero{padding-top:45px}}
