@@ -1,42 +1,63 @@
-# Engineering Portfolio — Sanoshan Anton Jeyakumar
+# Engineering Portfolio
 
-Professional robotics, electronics, embedded systems and hands-on hardware portfolio.
+**Sanoshan Anton Jeyakumar**  
+Robotics · Electronics · Embedded Systems · Mechanical Prototyping · Automation
 
-## Preview / deployment
+[**View the live portfolio**](https://sanoshan06.github.io/Engineering-Portfolio/)
 
-This repository is a static website. Open `index.html` locally to view it, or enable GitHub Pages from **Settings → Pages → Build and deployment → Deploy from a branch → main / (root)** after merging the development pull request.
+---
 
-Public website (GitHub Pages):
+## About
 
-https://sanoshan06.github.io/Engineering-Portfolio/
+I'm a robotics and electronics professional with hands-on experience in robot integration, hardware troubleshooting, embedded systems and rapid prototyping.
 
-## Content and media
+I enjoy taking a project from an initial concept to a working system through assembly, programming, testing and iterative improvements. This portfolio highlights a selection of my practical work, with original photos and videos wherever available.
 
-The first version uses **actual project media** stored in the separate original portfolio repository at [Sanoshan06/Portfolio](https://github.com/Sanoshan06/Portfolio). No third-party stock photos are represented as personal work.
+## Featured Projects
 
-The autonomous mobile robot source video exceeds 100 MB and is embedded from the original repository instead of being copied. Playback may be slow or fail on some browsers or mobile connections; its source link remains available. The robotic arm demo is a separate optimized MP4 hosted in this repository. Other media remain linked to the original repository.
+| Project | Overview | Evidence |
+| --- | --- | --- |
+| **Autonomous Mobile Robot** | Mobile robot integrating drive motors, ultrasonic sensing and obstacle avoidance. | [Demonstration video](https://github.com/Sanoshan06/Portfolio/blob/main/public/videos/obstacle-avoidance-robot.mp4) |
+| **Robotic Arm Integration & Motion Control** | Installation, configuration, motion programming, functional testing, troubleshooting and repairs of a robotic arm system. | [Demonstration video](robotic-arm-demo-web.mp4) |
+| **Minecraft Ore LED Cube** | Interactive LED cube built with ESP32, individually addressable LEDs, WLED and Home Assistant integration. | [Demonstration video](https://github.com/Sanoshan06/Portfolio/blob/main/public/videos/minecraft-led-cube.mp4) |
+| **Resistor Storage PCB** | Resistor storage project designed and developed from concept through PCB design and final implementation. | [Original project photos](https://github.com/Sanoshan06/Portfolio/tree/main/public/images) |
+| **Smart Digital Clock** | Connected clock prototype combining embedded electronics, display output and programmed behavior. | [Demonstration video](https://github.com/Sanoshan06/Portfolio/blob/main/public/videos/Digital%20Clock.mp4) |
 
-## Projects included
+Each project is presented on the [live website](https://sanoshan06.github.io/Engineering-Portfolio/#projects) with its technical context, relevant technologies and available media.
 
-- Autonomous Mobile Robot
-- Robotic Arm Integration & Motion Control (original compressed demonstration hosted in this repository)
-- Minecraft Ore LED Cube
-- Resistor Storage PCB (three original project photos)
-- Smart Digital Clock
+## Technical Skills
 
-## Next improvements
+- **Robotics and integration:** Mechanical assembly, motor and sensor integration, robot configuration, motion programming and testing
+- **Electronics and embedded systems:** PCB prototyping, soldering, microcontrollers, ESP32 and hardware troubleshooting
+- **Mechanical design and fabrication:** Fusion 360, SolidWorks, CNC and milling equipment, 3D printing and mechanical prototyping
+- **Testing and maintenance:** Functional verification, diagnostics, calibration, repairs and quality checks
+- **Automation and connected systems:** Home Assistant, WLED, IoT devices and embedded control
 
-- Confirm wording and project attribution with the owner.
-- Add original Stewart Platform, CAD and workshop media if available.
-- Add deeper project case studies: objective, individual contribution, process, technical challenges, test results.
-- Compress / host the 103 MB autonomous mobile robot demonstration more reliably.
-- Add a current CV after review.
-- Complete live-browser testing on desktop and mobile, including video playback and full-screen behavior.
+## Background
 
-## Structure
+My technical background includes a **DEUST in Digital Information and Electronic Systems** and hands-on robotics and electronics experience at **Polytech Sorbonne**.
 
-- `index.html`: static accessible site
-- `styles.css`: responsive layout and design
-- `script.js`: project category filtering and media fallback
+## Portfolio Website
 
-Built without frameworks or external UI dependencies.
+This repository contains the source code for the portfolio website, hosted with GitHub Pages.
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Portfolio content and project presentations |
+| `styles.css` | Responsive layout and visual design |
+| `script.js` | Project filtering and media fallback |
+| `robotic-arm-demo-web.mp4` | Optimized robotic arm demonstration |
+
+The site uses HTML, CSS and JavaScript without a frontend framework. To preview it locally, open `index.html` in a browser.
+
+### Media and Credits
+
+All project media shown as my work comes from my own documented projects. Some images and videos are loaded from my [earlier portfolio repository](https://github.com/Sanoshan06/Portfolio), which remains separate.
+
+The autonomous mobile robot video is relatively large (over 100 MB), so loading it may take longer on some connections. A direct link to its source is provided in the project card.
+
+## Links
+
+- [Live Engineering Portfolio](https://sanoshan06.github.io/Engineering-Portfolio/)
+- [GitHub Profile](https://github.com/Sanoshan06)
+- [Original Portfolio Repository](https://github.com/Sanoshan06/Portfolio)
